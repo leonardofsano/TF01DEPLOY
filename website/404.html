@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página não encontrada — NexaTech Soluções Digitais.">
+    <title>404 — Página Não Encontrada | NexaTech</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVEGAÇÃO ===== -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo-area" aria-label="NexaTech - Página Inicial">
+                <img src="images/logo.svg" alt="Logo NexaTech" width="48" height="48">
+                <div>
+                    <div class="logo-nome">NexaTech</div>
+                    <div class="logo-slogan">Soluções Digitais</div>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="pagina-erro" role="main" aria-labelledby="erro-titulo">
+            <div class="erro-conteudo">
+                <div class="erro-numero" aria-hidden="true">404</div>
+
+                <h2 id="erro-titulo">Página Não Encontrada</h2>
+                <p>
+                    Oops! A página que você está procurando não existe, foi movida ou está temporariamente indisponível.
+                    <br>Verifique o endereço digitado ou use os links abaixo para navegar pelo site.
+                </p>
+
+                <div class="erro-links">
+                    <a href="index.html" class="btn btn-primario">🏠 Voltar para a Home</a>
+                    <a href="servicos.html" class="btn btn-outline">Ver Serviços</a>
+                    <a href="contato.html" class="btn btn-outline">Fale Conosco</a>
+                </div>
+
+                <p style="margin-top:2.5rem;font-size:0.9rem;color:#adb5bd;">
+                    Se você acredita que isso é um erro, entre em contato:<br>
+                    <a href="mailto:contato@nexatech.com.br">contato@nexatech.com.br</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>NexaTech Soluções Digitais</h4>
+                <p>Transformamos ideias em tecnologia de alto impacto.</p>
+                <p>CNPJ: 12.345.678/0001-99</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre a Empresa</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="servicos.html">Desenvolvimento Web</a></li>
+                    <li><a href="servicos.html">Automação</a></li>
+                    <li><a href="servicos.html">Nuvem</a></li>
+                    <li><a href="servicos.html">Mobile</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>📍 Av. Tecnologia, 1500 — São Paulo, SP</p>
+                <p>📞 (11) 9 8765-4321</p>
+                <p>✉️ contato@nexatech.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 NexaTech Soluções Digitais. Todos os direitos reservados.</span>
+            <span>TF01 — Implementação de Software | UniFAAT 2026.1</span>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('aberto');
+            menuToggle.setAttribute('aria-expanded', isOpen);
+        });
+        mainNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('aberto');
+                menuToggle.setAttribute('aria-expanded', false);
+            });
+        });
+    </script>
+
+</body>
+</html>

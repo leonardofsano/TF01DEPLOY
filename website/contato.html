@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a NexaTech Soluções Digitais. Solicite um orçamento gratuito para seu projeto de tecnologia.">
+    <title>Contato | NexaTech Soluções Digitais</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVEGAÇÃO ===== -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo-area" aria-label="NexaTech - Página Inicial">
+                <img src="images/logo.svg" alt="Logo NexaTech" width="48" height="48">
+                <div>
+                    <div class="logo-nome">NexaTech</div>
+                    <div class="logo-slogan">Soluções Digitais</div>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html" class="ativo" aria-current="page">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== PAGE HERO ===== -->
+        <section class="page-hero" aria-labelledby="page-titulo">
+            <h1 id="page-titulo">Fale Conosco</h1>
+            <p>Estamos prontos para transformar o seu projeto em realidade. Entre em contato!</p>
+        </section>
+
+        <!-- ===== BREADCRUMB ===== -->
+        <nav class="breadcrumb" aria-label="Você está em">
+            <div class="breadcrumb-inner">
+                <a href="index.html">Home</a>
+                <span aria-hidden="true">›</span>
+                <span class="atual">Contato</span>
+            </div>
+        </nav>
+
+        <!-- ===== SEÇÃO DE CONTATO ===== -->
+        <section aria-labelledby="contato-titulo">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2 id="contato-titulo">Vamos Conversar?</h2>
+                    <p>Preencha o formulário ou use um dos nossos canais de atendimento. Respondemos em até 24h.</p>
+                </div>
+
+                <div class="contato-grid">
+
+                    <!-- Info de contato -->
+                    <aside aria-label="Informações de contato">
+                        <h2>Informações de Contato</h2>
+                        <p>Escolha o canal que preferir. Nossa equipe está disponível de segunda a sexta, das 8h às 18h.</p>
+
+                        <div class="contato-item">
+                            <div class="contato-item-icone" aria-hidden="true">📍</div>
+                            <div class="contato-item-texto">
+                                <strong>Endereço</strong>
+                                <span>Av. Tecnologia, 1500 — 8º andar<br>Bela Vista, São Paulo — SP, 01310-100</span>
+                            </div>
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-item-icone" aria-hidden="true">📞</div>
+                            <div class="contato-item-texto">
+                                <strong>Telefone / WhatsApp</strong>
+                                <span>(11) 9 8765-4321</span>
+                            </div>
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-item-icone" aria-hidden="true">✉️</div>
+                            <div class="contato-item-texto">
+                                <strong>E-mail Comercial</strong>
+                                <span>contato@nexatech.com.br</span>
+                            </div>
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-item-icone" aria-hidden="true">🛠️</div>
+                            <div class="contato-item-texto">
+                                <strong>Suporte Técnico</strong>
+                                <span>suporte@nexatech.com.br</span>
+                            </div>
+                        </div>
+
+                        <div class="contato-item">
+                            <div class="contato-item-icone" aria-hidden="true">🕐</div>
+                            <div class="contato-item-texto">
+                                <strong>Horário de Atendimento</strong>
+                                <span>Segunda a Sexta: 8h às 18h</span>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Formulário -->
+                    <div class="form-card" role="region" aria-labelledby="form-titulo">
+                        <h3 id="form-titulo">Solicitar Orçamento Gratuito</h3>
+
+                        <form id="contatoForm" novalidate aria-describedby="form-desc">
+                            <p id="form-desc" style="font-size:0.85rem;color:#6c757d;margin-bottom:1.2rem;">
+                                Campos marcados com <abbr title="obrigatório">*</abbr> são obrigatórios.
+                            </p>
+
+                            <div class="form-linha">
+                                <div class="form-grupo">
+                                    <label for="nome">Nome completo *</label>
+                                    <input
+                                        type="text"
+                                        id="nome"
+                                        name="nome"
+                                        placeholder="Seu nome"
+                                        required
+                                        autocomplete="name"
+                                        aria-required="true"
+                                    >
+                                </div>
+                                <div class="form-grupo">
+                                    <label for="empresa">Empresa</label>
+                                    <input
+                                        type="text"
+                                        id="empresa"
+                                        name="empresa"
+                                        placeholder="Nome da empresa"
+                                        autocomplete="organization"
+                                    >
+                                </div>
+                            </div>
+
+                            <div class="form-linha">
+                                <div class="form-grupo">
+                                    <label for="email">E-mail *</label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="seu@email.com"
+                                        required
+                                        autocomplete="email"
+                                        aria-required="true"
+                                    >
+                                </div>
+                                <div class="form-grupo">
+                                    <label for="telefone">Telefone / WhatsApp</label>
+                                    <input
+                                        type="tel"
+                                        id="telefone"
+                                        name="telefone"
+                                        placeholder="(11) 9 0000-0000"
+                                        autocomplete="tel"
+                                    >
+                                </div>
+                            </div>
+
+                            <div class="form-grupo">
+                                <label for="servico">Serviço de Interesse *</label>
+                                <select id="servico" name="servico" required aria-required="true">
+                                    <option value="" disabled selected>Selecione um serviço...</option>
+                                    <option value="web">Desenvolvimento Web</option>
+                                    <option value="mobile">Aplicativo Mobile</option>
+                                    <option value="automacao">Automação de Processos</option>
+                                    <option value="cloud">Cloud Computing / DevOps</option>
+                                    <option value="seguranca">Segurança Digital</option>
+                                    <option value="bi">Business Intelligence</option>
+                                    <option value="integracao">Integração de Sistemas</option>
+                                    <option value="suporte">Suporte e Manutenção</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-grupo">
+                                <label for="orcamento">Orçamento Estimado</label>
+                                <select id="orcamento" name="orcamento">
+                                    <option value="" disabled selected>Selecione uma faixa...</option>
+                                    <option value="ate5k">Até R$ 5.000</option>
+                                    <option value="5k-15k">R$ 5.000 – R$ 15.000</option>
+                                    <option value="15k-50k">R$ 15.000 – R$ 50.000</option>
+                                    <option value="acima50k">Acima de R$ 50.000</option>
+                                    <option value="nao-sei">Não sei ainda</option>
+                                </select>
+                            </div>
+
+                            <div class="form-grupo">
+                                <label for="mensagem">Descreva seu Projeto *</label>
+                                <textarea
+                                    id="mensagem"
+                                    name="mensagem"
+                                    rows="5"
+                                    placeholder="Conte-nos sobre seu projeto, necessidades e expectativas..."
+                                    required
+                                    aria-required="true"
+                                ></textarea>
+                            </div>
+
+                            <div class="form-grupo">
+                                <label style="display:flex;align-items:flex-start;gap:0.5rem;cursor:pointer;font-weight:400;">
+                                    <input
+                                        type="checkbox"
+                                        id="aceite"
+                                        name="aceite"
+                                        required
+                                        style="width:auto;margin-top:3px;"
+                                        aria-required="true"
+                                    >
+                                    <span style="font-size:0.88rem;color:#555;">
+                                        Li e concordo com a <a href="#" style="color:var(--cor-primaria);">Política de Privacidade</a> e autorizo o contato da NexaTech sobre meu projeto. *
+                                    </span>
+                                </label>
+                            </div>
+
+                            <!-- Feedback de erro/sucesso (JS) -->
+                            <div id="form-feedback" role="alert" aria-live="polite" style="display:none;"></div>
+
+                            <button type="submit" class="btn-enviar">
+                                Enviar Solicitação
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAPA PLACEHOLDER ===== -->
+        <section class="fundo-escuro" aria-labelledby="mapa-titulo">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2 id="mapa-titulo">Nossa Localização</h2>
+                    <p>Av. Tecnologia, 1500 — Bela Vista, São Paulo — SP</p>
+                </div>
+                <div style="
+                    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-destaque));
+                    border-radius: var(--raio-borda);
+                    height: 260px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: #fff;
+                    font-size: 1.1rem;
+                    font-weight: 600;
+                    box-shadow: var(--sombra-card);
+                " role="img" aria-label="Mapa indicando localização da NexaTech na Av. Tecnologia, 1500, São Paulo">
+                    📍 Av. Tecnologia, 1500 — Bela Vista, São Paulo — SP<br>
+                    <span style="font-size:0.85rem;font-weight:400;opacity:0.88;">(Integrar Google Maps em ambiente de produção)</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>NexaTech Soluções Digitais</h4>
+                <p>Transformamos ideias em tecnologia de alto impacto.</p>
+                <p>CNPJ: 12.345.678/0001-99</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre a Empresa</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="servicos.html">Desenvolvimento Web</a></li>
+                    <li><a href="servicos.html">Automação</a></li>
+                    <li><a href="servicos.html">Nuvem</a></li>
+                    <li><a href="servicos.html">Mobile</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>📍 Av. Tecnologia, 1500 — São Paulo, SP</p>
+                <p>📞 (11) 9 8765-4321</p>
+                <p>✉️ contato@nexatech.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 NexaTech Soluções Digitais. Todos os direitos reservados.</span>
+            <span>TF01 — Implementação de Software | UniFAAT 2026.1</span>
+        </div>
+    </footer>
+
+    <script>
+        // Menu hamburguer
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('aberto');
+            menuToggle.setAttribute('aria-expanded', isOpen);
+        });
+        mainNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('aberto');
+                menuToggle.setAttribute('aria-expanded', false);
+            });
+        });
+
+        // Validação e feedback do formulário (frontend only)
+        const form = document.getElementById('contatoForm');
+        const feedback = document.getElementById('form-feedback');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const nome    = document.getElementById('nome').value.trim();
+            const email   = document.getElementById('email').value.trim();
+            const servico = document.getElementById('servico').value;
+            const msg     = document.getElementById('mensagem').value.trim();
+            const aceite  = document.getElementById('aceite').checked;
+
+            if (!nome || !email || !servico || !msg || !aceite) {
+                feedback.style.display = 'block';
+                feedback.style.background = '#fff3f3';
+                feedback.style.color = '#dc3545';
+                feedback.style.padding = '0.85rem 1rem';
+                feedback.style.borderRadius = '8px';
+                feedback.style.marginBottom = '1rem';
+                feedback.style.border = '1px solid #f5c6cb';
+                feedback.textContent = '⚠️ Por favor, preencha todos os campos obrigatórios (*) e aceite a política de privacidade.';
+                return;
+            }
+
+            // Simula envio bem-sucedido
+            feedback.style.display = 'block';
+            feedback.style.background = '#d1e7dd';
+            feedback.style.color = '#0a3622';
+            feedback.style.padding = '0.85rem 1rem';
+            feedback.style.borderRadius = '8px';
+            feedback.style.marginBottom = '1rem';
+            feedback.style.border = '1px solid #a3cfbb';
+            feedback.textContent = '✅ Mensagem enviada com sucesso! Nossa equipe entrará em contato em até 24h.';
+
+            form.reset();
+            window.scrollTo({ top: feedback.offsetTop - 100, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

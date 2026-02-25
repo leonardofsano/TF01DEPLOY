@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os serviços da NexaTech: desenvolvimento web, automação, cloud, mobile, segurança e Business Intelligence.">
+    <title>Serviços | NexaTech Soluções Digitais</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVEGAÇÃO ===== -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo-area" aria-label="NexaTech - Página Inicial">
+                <img src="images/logo.svg" alt="Logo NexaTech" width="48" height="48">
+                <div>
+                    <div class="logo-nome">NexaTech</div>
+                    <div class="logo-slogan">Soluções Digitais</div>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html" class="ativo" aria-current="page">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== PAGE HERO ===== -->
+        <section class="page-hero" aria-labelledby="page-titulo">
+            <h1 id="page-titulo">Nossos Serviços</h1>
+            <p>Soluções digitais completas para cada necessidade do seu negócio.</p>
+        </section>
+
+        <!-- ===== BREADCRUMB ===== -->
+        <nav class="breadcrumb" aria-label="Você está em">
+            <div class="breadcrumb-inner">
+                <a href="index.html">Home</a>
+                <span aria-hidden="true">›</span>
+                <span class="atual">Serviços</span>
+            </div>
+        </nav>
+
+        <!-- ===== CARDS DE SERVIÇOS ===== -->
+        <section aria-labelledby="servicos-titulo">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2 id="servicos-titulo">O Que Oferecemos</h2>
+                    <p>Cada serviço é desenvolvido com metodologia ágil e foco em resultados mensuráveis.</p>
+                </div>
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">💻</div>
+                        <h3>Desenvolvimento Web</h3>
+                        <p>Sistemas web sob medida, desde sites institucionais até plataformas SaaS complexas, usando as tecnologias mais modernas do mercado.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">⚙️</div>
+                        <h3>Automação de Processos (RPA)</h3>
+                        <p>Eliminamos tarefas repetitivas com robôs de software, reduzindo erros e liberando sua equipe para atividades estratégicas.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">☁️</div>
+                        <h3>Cloud Computing</h3>
+                        <p>Migração, arquitetura e gerenciamento de infraestrutura em nuvem (AWS, Azure, GCP) com foco em escalabilidade e custo-benefício.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">📱</div>
+                        <h3>Aplicativos Mobile</h3>
+                        <p>Desenvolvimento de apps nativos (Swift, Kotlin) e híbridos (Flutter, React Native) com design centrado no usuário.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🔒</div>
+                        <h3>Segurança Digital</h3>
+                        <p>Pentest, análise de vulnerabilidades, LGPD, implementação de políticas de segurança e treinamento de equipes.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">📊</div>
+                        <h3>Business Intelligence</h3>
+                        <p>Dashboards gerenciais, data warehousing e análise preditiva para transformar dados em decisões estratégicas.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🔗</div>
+                        <h3>Integração de Sistemas</h3>
+                        <p>APIs RESTful, webhooks e integração com ERPs, CRMs e plataformas de e-commerce para conectar todos os seus sistemas.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🛠️</div>
+                        <h3>Suporte e Manutenção</h3>
+                        <p>Planos de suporte técnico mensal com SLA definido, monitoramento 24/7 e evolução contínua dos sistemas.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icone" aria-hidden="true">🎓</div>
+                        <h3>Treinamento e Capacitação</h3>
+                        <p>Workshops e cursos personalizados sobre tecnologias, metodologias ágeis e boas práticas de desenvolvimento.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DETALHAMENTO POR ACCORDION ===== -->
+        <section class="fundo-escuro" aria-labelledby="detalhe-titulo">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2 id="detalhe-titulo">Detalhes dos Serviços</h2>
+                    <p>Saiba mais sobre cada solução que oferecemos.</p>
+                </div>
+                <div class="accordion" role="list">
+
+                    <div class="accordion-item" role="listitem">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="acc1">
+                            💻 Desenvolvimento Web — Sistemas e Portais Corporativos
+                        </button>
+                        <div class="accordion-body" id="acc1" role="region">
+                            <p>Desenvolvemos aplicações web completas utilizando tecnologias modernas como React, Vue.js, Node.js, Python/Django e PHP/Laravel. Nosso processo inclui:</p>
+                            <ul>
+                                <li>Levantamento de requisitos e prototipação</li>
+                                <li>Design UX/UI responsivo e acessível</li>
+                                <li>Desenvolvimento front-end e back-end</li>
+                                <li>Testes automatizados (unitários, integração e E2E)</li>
+                                <li>Deploy em ambiente de produção com CI/CD</li>
+                                <li>Documentação técnica e treinamento dos usuários</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" role="listitem">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="acc2">
+                            ⚙️ Automação de Processos — RPA e Workflows
+                        </button>
+                        <div class="accordion-body" id="acc2" role="region">
+                            <p>Utilizamos ferramentas como UiPath, Automation Anywhere e scripts Python para automatizar tarefas repetitivas, como:</p>
+                            <ul>
+                                <li>Extração e processamento de dados de planilhas e PDFs</li>
+                                <li>Integração automática entre sistemas sem API</li>
+                                <li>Envio automático de relatórios e notificações</li>
+                                <li>Preenchimento automático de formulários e sistemas legados</li>
+                                <li>Conciliação financeira e fiscal</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" role="listitem">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="acc3">
+                            ☁️ Cloud Computing — Infraestrutura e DevOps
+                        </button>
+                        <div class="accordion-body" id="acc3" role="region">
+                            <p>Nossa equipe certificada em AWS, Azure e Google Cloud oferece:</p>
+                            <ul>
+                                <li>Assessment e planejamento de migração para nuvem</li>
+                                <li>Arquitetura de microsserviços com containers Docker/Kubernetes</li>
+                                <li>Implementação de pipelines CI/CD (GitHub Actions, GitLab CI)</li>
+                                <li>Monitoramento com Prometheus, Grafana e CloudWatch</li>
+                                <li>Gestão de custos e otimização de recursos na nuvem</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" role="listitem">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="acc4">
+                            🔒 Segurança Digital — LGPD e Pentest
+                        </button>
+                        <div class="accordion-body" id="acc4" role="region">
+                            <p>Protegemos os ativos digitais da sua empresa com:</p>
+                            <ul>
+                                <li>Análise de vulnerabilidades e relatório de riscos</li>
+                                <li>Testes de invasão (pentest) em aplicações web e mobile</li>
+                                <li>Adequação à LGPD: mapeamento de dados e políticas de privacidade</li>
+                                <li>Configuração de WAF, firewall e políticas de acesso</li>
+                                <li>Treinamento de conscientização em segurança para colaboradores</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PLANOS E PREÇOS ===== -->
+        <section aria-labelledby="precos-titulo">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2 id="precos-titulo">Planos de Suporte</h2>
+                    <p>Escolha o plano que melhor atende às necessidades do seu negócio.</p>
+                </div>
+                <div class="precos-grid">
+                    <article class="preco-card">
+                        <h3>Starter</h3>
+                        <div class="preco-valor">R$ 990</div>
+                        <div class="preco-periodo">por mês</div>
+                        <ul>
+                            <li>5 horas de suporte/mês</li>
+                            <li>Tempo de resposta: 24h</li>
+                            <li>Atualizações de segurança</li>
+                            <li>Monitoramento básico</li>
+                            <li>Relatório mensal</li>
+                        </ul>
+                        <a href="contato.html" class="btn btn-outline">Contratar</a>
+                    </article>
+
+                    <article class="preco-card destaque">
+                        <div class="preco-badge">Mais Popular</div>
+                        <h3>Business</h3>
+                        <div class="preco-valor">R$ 2.490</div>
+                        <div class="preco-periodo">por mês</div>
+                        <ul>
+                            <li>20 horas de suporte/mês</li>
+                            <li>Tempo de resposta: 4h</li>
+                            <li>Atualizações e melhorias</li>
+                            <li>Monitoramento 24/7</li>
+                            <li>Gerente de conta dedicado</li>
+                        </ul>
+                        <a href="contato.html" class="btn btn-primario">Contratar</a>
+                    </article>
+
+                    <article class="preco-card">
+                        <h3>Enterprise</h3>
+                        <div class="preco-valor">Sob consulta</div>
+                        <div class="preco-periodo">&nbsp;</div>
+                        <ul>
+                            <li>Horas ilimitadas</li>
+                            <li>Atendimento imediato</li>
+                            <li>Equipe dedicada</li>
+                            <li>SLA customizado</li>
+                            <li>Suporte on-site disponível</li>
+                        </ul>
+                        <a href="contato.html" class="btn btn-outline">Fale Conosco</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA ===== -->
+        <section class="secao-destaque" aria-labelledby="cta-titulo">
+            <div class="container text-center">
+                <div class="section-titulo">
+                    <h2 id="cta-titulo">Precisa de uma Solução Personalizada?</h2>
+                    <p>Entre em contato e nossa equipe vai montar uma proposta sob medida para o seu projeto.</p>
+                </div>
+                <a href="contato.html" class="btn btn-primario">Solicitar Proposta</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>NexaTech Soluções Digitais</h4>
+                <p>Transformamos ideias em tecnologia de alto impacto.</p>
+                <p>CNPJ: 12.345.678/0001-99</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre a Empresa</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="servicos.html">Desenvolvimento Web</a></li>
+                    <li><a href="servicos.html">Automação</a></li>
+                    <li><a href="servicos.html">Nuvem</a></li>
+                    <li><a href="servicos.html">Mobile</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>📍 Av. Tecnologia, 1500 — São Paulo, SP</p>
+                <p>📞 (11) 9 8765-4321</p>
+                <p>✉️ contato@nexatech.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 NexaTech Soluções Digitais. Todos os direitos reservados.</span>
+            <span>TF01 — Implementação de Software | UniFAAT 2026.1</span>
+        </div>
+    </footer>
+
+    <script>
+        // Menu hamburguer
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('aberto');
+            menuToggle.setAttribute('aria-expanded', isOpen);
+        });
+        mainNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('aberto');
+                menuToggle.setAttribute('aria-expanded', false);
+            });
+        });
+
+        // Accordion
+        document.querySelectorAll('.accordion-header').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const isOpen = btn.classList.contains('aberto');
+                // Fecha todos
+                document.querySelectorAll('.accordion-header').forEach(b => {
+                    b.classList.remove('aberto');
+                    b.setAttribute('aria-expanded', false);
+                    document.getElementById(b.getAttribute('aria-controls')).classList.remove('aberto');
+                });
+                // Abre o clicado (se não estava aberto)
+                if (!isOpen) {
+                    btn.classList.add('aberto');
+                    btn.setAttribute('aria-expanded', true);
+                    document.getElementById(btn.getAttribute('aria-controls')).classList.add('aberto');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
